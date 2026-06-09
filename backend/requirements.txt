@@ -3,7 +3,6 @@ uvicorn[standard]
 python-multipart
 pymupdf
 langchain-text-splitters
-sentence-transformers
 faiss-cpu
 google-genai
 python-dotenv
